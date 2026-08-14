@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Create Account — Greysoft Technologies</title>
+<link rel="stylesheet" href="auth.css">
+</head>
+<body>
+
+<div class="auth-shell">
+  <div class="auth-card">
+
+    <div class="brand-lockup">
+      <img src="assets/greysoft-logo.png" alt="Greysoft Technologies" class="brand-logo">
+    </div>
+
+    <div class="auth-card-panel">
+      <h1 class="auth-heading">Create Account</h1>
+      <p class="auth-subtext">Enter your details to register as a new user.</p>
+
+      <form id="signup-form" novalidate>
+
+        <div class="field-group">
+          <label class="field-label" for="full-name">Full Name</label>
+          <div class="field-input-wrap">
+            <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="8" r="4"></circle>
+              <path d="M4 21c0-4.4 3.6-8 8-8s8 3.6 8 8"></path>
+            </svg>
+            <input type="text" id="full-name" name="fullName" placeholder="John Doe" autocomplete="name">
+          </div>
+        </div>
+
+        <div class="field-group">
+          <label class="field-label" for="status">Status</label>
+          <div class="field-input-wrap select-wrap">
+            <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M20 7h-3V5a2 2 0 0 0-2-2H9a2 2 0 0 0-2 2v2H4a1 1 0 0 0-1 1v11a1 1 0 0 0 1 1h16a1 1 0 0 0 1-1V8a1 1 0 0 0-1-1Z"></path>
+              <path d="M9 5h6v2H9z"></path>
+            </svg>
+            <select id="status" name="status">
+              <option value="student" selected>Student</option>
+              <option value="siwes">SIWES</option>
+              <option value="corp_member">Corp Member</option>
+              <option value="tutor">Tutor</option>
+              <option value="staff">Staff</option>
+            </select>
+            <svg class="chevron" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="m6 9 6 6 6-6"></path>
+            </svg>
+          </div>
+        </div>
+
+        <div class="field-group">
+          <label class="field-label" for="status">Department</label>
+          <div class="field-input-wrap select-wrap">
+            <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M20 7h-3V5a2 2 0 0 0-2-2H9a2 2 0 0 0-2 2v2H4a1 1 0 0 0-1 1v11a1 1 0 0 0 1 1h16a1 1 0 0 0 1-1V8a1 1 0 0 0-1-1Z"></path>
+              <path d="M9 5h6v2H9z"></path>
+            </svg>
+            <select id="status" name="status">
+              <option value="frontend" selected>Frontend</option>
+              <option value="cyber_security">Cyber Security</option>
+              <option value="backend">Backend</option>
+              <option value="ui/ux">UI/UX</option>
+              <option value="data_analytics">Data Analytics</option>
+              <option value="social_media_management">Social Media Management</option>
+            </select>
+            <svg class="chevron" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="m6 9 6 6 6-6"></path>
+            </svg>
+          </div>
+        </div>
+
+        <div class="field-group">
+          <label class="field-label" for="signup-email">Email Address</label>
+          <div class="field-input-wrap">
+            <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+              <path d="m2 6 10 7 10-7"></path>
+            </svg>
+            <input type="email" id="signup-email" name="email" placeholder="john.doe@greysoft.com" autocomplete="email">
+          </div>
+        </div>
+
+        <div class="field-group" style="margin-bottom: 22px;">
+          <label class="field-label" for="signup-password">Password</label>
+          <div class="field-input-wrap">
+            <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="4" y="10" width="16" height="11" rx="2"></rect>
+              <path d="M8 10V7a4 4 0 0 1 8 0v3"></path>
+            </svg>
+            <input type="password" id="signup-password" name="password" placeholder="••••••••" autocomplete="new-password">
+          </div>
+        </div>
+
+        <button type="submit" class="btn-auth-primary">Create Account</button>
+      </form>
+
+      <p class="auth-switch-text">Already have an account? <a href="login.html" class="link-maroon">Log in</a></p>
+    </div>
+
+  </div>
+</div>
+
+</body>
+</html>

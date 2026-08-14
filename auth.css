@@ -1,0 +1,266 @@
+/* ==========================================================================
+   Greysoft Technologies — auth pages (login / sign-up / forgot password)
+   Matches design team's Figma. Kept separate from the earlier prototype
+   tokens in style.css since this is the real brand system to build against.
+   ========================================================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+:root {
+  --brand-maroon:      #6B1F3A;
+  --brand-maroon-dark: #551830;
+  --brand-ink:         #1C1C1F;
+  --brand-muted:       #6B7280;
+  --brand-placeholder: #9CA3AF;
+  --brand-border:      #E5E5E5;
+  --brand-page-bg:     #F9F9F9;
+  --brand-card-bg:     #FFFFFF;
+  --brand-field-bg:    #FFFFFF;
+  --brand-dot-grey:    #B9B9BE;
+
+  --radius-sm: 12px;
+  --radius-md: 18px;
+  --shadow-card: 0 1px 2px rgba(20,20,25,0.03), 0 12px 28px rgba(20,20,25,0.07);
+}
+
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  color: var(--brand-ink);
+  background: var(--brand-page-bg);
+  -webkit-font-smoothing: antialiased;
+}
+
+button, input, select {
+  font-family: 'Inter', sans-serif;
+}
+
+/* ---------- Mobile shell ---------- */
+.auth-shell {
+  min-height: 100vh;
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  padding: 56px 20px;
+}
+
+.auth-card {
+  width: 100%;
+  max-width: 300px;
+  text-align: center;
+}
+
+/* Signup wraps its form in a distinct elevated panel; login does not */
+.auth-card-panel {
+  background: var(--brand-card-bg);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-card);
+  padding: 28px 22px 26px;
+  margin-top: 28px;
+}
+
+/* ---------- Logo mark ---------- */
+.brand-lockup {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 40px;
+}
+
+.brand-dots {
+  display: grid;
+  grid-template-columns: repeat(2, 11px);
+  grid-template-rows: repeat(2, 11px);
+  gap: 5px;
+}
+
+.brand-dots span { border-radius: 50%; }
+.brand-dots span:nth-child(1) { background: var(--brand-dot-grey); }
+.brand-dots span:nth-child(2) { background: var(--brand-maroon); }
+.brand-dots span:nth-child(3) { background: var(--brand-dot-grey); }
+.brand-dots span:nth-child(4) { background: var(--brand-dot-grey); }
+
+.brand-name {
+  font-size: 15px;
+  font-weight: 700;
+  line-height: 1.25;
+  color: var(--brand-ink);
+  text-align: left;
+}
+
+/* ---------- Headings ---------- */
+.auth-heading {
+  font-size: 21px;
+  font-weight: 700;
+  margin: 0 0 8px;
+  color: var(--brand-ink);
+}
+
+.auth-heading.is-maroon { color: var(--brand-maroon); }
+
+.auth-subtext {
+  font-size: 13.5px;
+  color: var(--brand-muted);
+  line-height: 1.5;
+  margin: 0 0 26px;
+}
+
+/* Form content (fields, buttons) is always left-aligned within the centered column */
+form { text-align: left; }
+
+/* ---------- Fields ---------- */
+.field-group { margin-bottom: 18px; }
+
+.field-label {
+  display: block;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--brand-ink);
+  margin-bottom: 7px;
+}
+
+.field-input-wrap {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.field-input-wrap svg {
+  position: absolute;
+  left: 14px;
+  width: 17px;
+  height: 17px;
+  stroke: var(--brand-placeholder);
+  pointer-events: none;
+}
+
+.field-input-wrap input,
+.field-input-wrap select {
+  width: 100%;
+  padding: 13px 14px 13px 40px;
+  border: 1.5px solid var(--brand-border);
+  border-radius: var(--radius-sm);
+  background: var(--brand-field-bg);
+  color: var(--brand-ink);
+  font-size: 14.5px;
+  appearance: none;
+}
+
+.field-input-wrap input::placeholder {
+  color: var(--brand-placeholder);
+}
+
+.field-input-wrap input:focus,
+.field-input-wrap select:focus {
+  outline: none;
+  border-color: var(--brand-maroon);
+}
+
+.field-input-wrap.select-wrap svg.chevron {
+  left: auto;
+  right: 14px;
+  stroke: var(--brand-ink);
+}
+
+.field-input-wrap.select-wrap select {
+  padding-left: 40px;
+  padding-right: 36px;
+  cursor: pointer;
+}
+
+/* ---------- Links & actions ---------- */
+.forgot-link-row {
+  display: flex;
+  justify-content: flex-end;
+  margin: -6px 0 20px;
+}
+
+.link-maroon {
+  color: var(--brand-maroon);
+  font-size: 13px;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.link-maroon:hover { text-decoration: underline; }
+
+.btn-auth-primary {
+  width: 100%;
+  padding: 14px;
+  border: none;
+  border-radius: var(--radius-sm);
+  background: var(--brand-maroon);
+  color: #FFFFFF;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.15s ease, transform 0.1s ease;
+}
+
+.btn-auth-primary:hover { background: var(--brand-maroon-dark); }
+.btn-auth-primary:active { transform: scale(0.98); }
+
+.auth-switch-text {
+  text-align: center;
+  font-size: 13.5px;
+  color: var(--brand-muted);
+  margin-top: 20px;
+}
+
+.back-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 13.5px;
+  font-weight: 600;
+  color: var(--brand-ink);
+  text-decoration: none;
+  margin-bottom: 24px;
+}
+
+.back-link svg {
+  width: 16px;
+  height: 16px;
+  stroke: var(--brand-ink);
+}
+
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+a:focus-visible {
+  outline: 2px solid var(--brand-maroon);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * { transition-duration: 0.001ms !important; }
+}
+ /* Left-aligns the back link above the card — auth-card is text-align:center
+     for the logo/heading, so the back link needs its own row to break out of that. */
+  .back-link-row {
+    text-align: left;
+    margin-bottom: 24px;
+  }
+
+  /* Forgot Password's card panel holds the logo too (unlike login),
+     so it needs a bit more top padding than the default auth-card-panel. */
+  .auth-card-panel.forgot-panel {
+    padding-top: 34px;
+  }
+
+  .forgot-panel .brand-lockup {
+    margin-bottom: 28px;
+  }
+
+  /* "Remember your password? Back to Log In" is longer than the other
+     switch-text lines and wraps at the shared 300px card width — nudge
+     it down slightly so it stays on one line like the Figma. */
+  .forgot-panel .auth-switch-text {
+    font-size: 12.5px;
+  }
