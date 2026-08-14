@@ -1,0 +1,19 @@
+Home - Jerry
+Scan - Jerry
+History - Evangel
+Profile - Collins
+Profile Edit - Collins
+Admin Home - Daniel
+Admin Filter - Evangel
+Admin History - Daniel
+Admin Student Directory - Daniel
+Admin Staff Directory - Jerry
+Admin Report - Shalli
+Admin Setting - Michael
+Admin User Management - Ife
+Admin History - Evangel
+Admin Profile - Michael
+Admin Profile Edit - Ife
+Admin Biometric - Ife
+Admin Access Control - Shalli
+Admin Setting - Shalli
